@@ -201,8 +201,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function toggleTrack(id) {
         const index = trackedIds.indexOf(id);
-        if (index === -1) trackedIds.push(id);
-        else trackedIds.splice(index, 1);
+        if (index === -1) {
+            trackedIds.push(id);
+            // Pulse effect for dashboard
+            trackerDashboard.classList.add('pulse-green');
+            setTimeout(() => trackerDashboard.classList.remove('pulse-green'), 600);
+        } else {
+            trackedIds.splice(index, 1);
+        }
         
         updateTrackerDashboard();
         const card = document.querySelector(`.subscription-card[data-id="${id}"]`);
@@ -302,10 +308,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function renderCards(data) {
         subscriptionGrid.innerHTML = '';
-        data.forEach(sub => {
+        data.forEach((sub, index) => {
             const clone = cardTemplate.content.cloneNode(true);
             const card = clone.querySelector('.subscription-card');
             card.dataset.id = sub.id;
+            
+            // Staggered entrance animation
+            card.style.animationDelay = `${index * 0.05}s`;
             
             card.querySelector('.app-name').textContent = sub.name;
             card.querySelector('.app-category').textContent = sub.category;
