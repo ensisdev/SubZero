@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
         appCountEl.textContent = allSubscriptions.length;
         let totalSaving = 0;
         allSubscriptions.forEach(sub => {
-            if (sub.alternatives.length > 0) {
+            if (sub.alternatives && sub.alternatives.length > 0) {
                 const subCost = sub.subscriptionCost.amount[currentCurrency];
                 const bestAltCost = sub.alternatives[0].cost[currentCurrency];
                 totalSaving += (subCost * 12 - bestAltCost);
@@ -183,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const sub = allSubscriptions.find(s => s.id === id);
             if (sub) {
                 totalMonthly += sub.subscriptionCost.amount[currentCurrency];
-                const recovery = (sub.subscriptionCost.amount[currentCurrency] * 12 * 5) - sub.alternatives[0].cost[currentCurrency];
+                const recovery = (sub.subscriptionCost.amount[currentCurrency] * 12 * 5) - (sub.alternatives[0] ? sub.alternatives[0].cost[currentCurrency] : 0);
                 totalRecovery += recovery;
 
                 const badge = document.createElement('span');
@@ -203,7 +203,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const index = trackedIds.indexOf(id);
         if (index === -1) {
             trackedIds.push(id);
-            // Pulse effect for dashboard
             trackerDashboard.classList.add('pulse-green');
             setTimeout(() => trackerDashboard.classList.remove('pulse-green'), 600);
         } else {
@@ -218,34 +217,38 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    clearTrackerBtn.addEventListener('click', () => {
-        trackedIds = [];
-        updateTrackerDashboard();
-        filterAndRender();
-    });
+    if(clearTrackerBtn) {
+        clearTrackerBtn.addEventListener('click', () => {
+            trackedIds = [];
+            updateTrackerDashboard();
+            filterAndRender();
+        });
+    }
 
     // 3. Modal Logic
-    openSuggestBtn.addEventListener('click', () => suggestModal.style.display = 'flex');
-    closeSuggestBtn.addEventListener('click', () => suggestModal.style.display = 'none');
+    if(openSuggestBtn) openSuggestBtn.addEventListener('click', () => suggestModal.style.display = 'flex');
+    if(closeSuggestBtn) closeSuggestBtn.addEventListener('click', () => suggestModal.style.display = 'none');
     window.addEventListener('click', (e) => { if (e.target === suggestModal) suggestModal.style.display = 'none'; });
 
-    submitSuggestBtn.addEventListener('click', () => {
-        const app = document.getElementById('suggestApp').value;
-        const alt = document.getElementById('suggestAlt').value;
-        const why = document.getElementById('suggestWhy').value;
+    if(submitSuggestBtn) {
+        submitSuggestBtn.addEventListener('click', () => {
+            const app = document.getElementById('suggestApp').value;
+            const alt = document.getElementById('suggestAlt').value;
+            const why = document.getElementById('suggestWhy').value;
 
-        if (!app || !alt) {
-            alert(currentLang === 'tr' ? 'Lütfen uygulama ve alternatif adını girin.' : 'Please enter app and alternative name.');
-            return;
-        }
+            if (!app || !alt) {
+                alert(currentLang === 'tr' ? 'Lütfen uygulama ve alternatif adını girin.' : 'Please enter app and alternative name.');
+                return;
+            }
 
-        const title = encodeURIComponent(`[SUGGESTION] ${app}`);
-        const body = encodeURIComponent(`**Subscription:** ${app}\n**Alternative:** ${alt}\n**Why:** ${why}\n\n*Sent via SubZero Web*`);
-        const githubUrl = `https://github.com/ensisdev/SubZero/issues/new?title=${title}&body=${body}`;
-        
-        window.open(githubUrl, '_blank');
-        suggestModal.style.display = 'none';
-    });
+            const title = encodeURIComponent(`[SUGGESTION] ${app}`);
+            const body = encodeURIComponent(`**Subscription:** ${app}\n**Alternative:** ${alt}\n**Why:** ${why}\n\n*Sent via SubZero Web*`);
+            const githubUrl = `https://github.com/ensisdev/SubZero/issues/new?title=${title}&body=${body}`;
+            
+            window.open(githubUrl, '_blank');
+            suggestModal.style.display = 'none';
+        });
+    }
 
     // 4. Lang & Currency Events
     document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -270,9 +273,11 @@ document.addEventListener('DOMContentLoaded', () => {
     async function fetchData() {
         try {
             const response = await fetch('data.json');
+            if (!response.ok) throw new Error('Network response was not ok');
             allSubscriptions = await response.json();
             applyUIUpdates();
         } catch (error) {
+            console.error('Fetch error:', error);
             subscriptionGrid.innerHTML = `<div class="loading cyber-glitch">${i18n[currentLang].errorLoad}</div>`;
         }
     }
@@ -285,10 +290,8 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.className = `filter-btn ${cat === activeCategory ? 'active' : ''}`;
             btn.textContent = i18n[currentLang][cat] || cat.toUpperCase();
             btn.addEventListener('click', () => {
-                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
                 activeCategory = cat;
-                filterAndRender();
+                applyUIUpdates(); // Re-render everything to maintain consistency
             });
             categoryFilters.appendChild(btn);
         });
@@ -318,7 +321,9 @@ document.addEventListener('DOMContentLoaded', () => {
             
             card.querySelector('.app-name').textContent = sub.name;
             card.querySelector('.app-category').textContent = sub.category;
-            card.querySelector('.cost-amount').textContent = `${currencySymbols[currentCurrency]}${sub.subscriptionCost.amount[currentCurrency]}`;
+            
+            const subAmt = sub.subscriptionCost.amount[currentCurrency];
+            card.querySelector('.cost-amount').textContent = `${currencySymbols[currentCurrency]}${subAmt}`;
             card.querySelector('.cost-period').textContent = i18n[currentLang].perMonth;
 
             const altList = card.querySelector('.alternatives-list');
@@ -339,7 +344,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const trackBtn = card.querySelector('.btn-track');
             if (trackedIds.includes(sub.id)) trackBtn.classList.add('active');
-            trackBtn.addEventListener('click', () => toggleTrack(sub.id));
+            trackBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                toggleTrack(sub.id);
+            });
 
             subscriptionGrid.appendChild(card);
         });
@@ -347,14 +355,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function updateSavings(card, sub) {
         const subCost = sub.subscriptionCost.amount[currentCurrency];
-        const bestAltCost = sub.alternatives[0].cost[currentCurrency];
+        const bestAltCost = sub.alternatives[0] ? sub.alternatives[0].cost[currentCurrency] : 0;
         const symbol = currencySymbols[currentCurrency];
         const calculate = (y) => Math.round((subCost * 12 * y) - bestAltCost);
         
         card.querySelector('.year-1').textContent = `${symbol}${calculate(1)}`;
         card.querySelector('.year-3').textContent = `${symbol}${calculate(3)}`;
         card.querySelector('.year-5').textContent = `${symbol}${calculate(5)}`;
-        card.querySelector('.savings-message').textContent = i18n[currentLang].switchMsg.replace('{app}', sub.alternatives[0].name).replace('{currency}', symbol).replace('{amount}', calculate(5));
+        
+        const altName = sub.alternatives[0] ? sub.alternatives[0].name : 'Alternative';
+        card.querySelector('.savings-message').textContent = i18n[currentLang].switchMsg.replace('{app}', altName).replace('{currency}', symbol).replace('{amount}', calculate(5));
     }
 
     fetchData();
