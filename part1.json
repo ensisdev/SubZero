@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "adobe-ps",
+    "name": "Adobe Photoshop",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 22.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Affinity Photo",
+        "type": "one-time",
+        "cost": 69.99,
+        "currency": "$",
+        "link": "https://affinity.serif.com/photo/"
+      },
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gimp.org/"
+      },
+      {
+        "name": "Photopea",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.photopea.com/"
+      },
+      {
+        "name": "Krita",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://krita.org/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-ai",
+    "name": "Adobe Illustrator",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 22.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Affinity Designer",
+        "type": "one-time",
+        "cost": 69.99,
+        "currency": "$",
+        "link": "https://affinity.serif.com/designer/"
+      },
+      {
+        "name": "Inkscape",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://inkscape.org/"
+      },
+      {
+        "name": "Vectornator",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.vectornator.io/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-id",
+    "name": "Adobe InDesign",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 22.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Affinity Publisher",
+        "type": "one-time",
+        "cost": 69.99,
+        "currency": "$",
+        "link": "https://affinity.serif.com/publisher/"
+      },
+      {
+        "name": "Scribus",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.scribus.net/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-lr",
+    "name": "Adobe Lightroom",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Darktable",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.darktable.org/"
+      },
+      {
+        "name": "RawTherapee",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://rawtherapee.com/"
+      },
+      {
+        "name": "digiKam",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.digikam.org/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-lr-classic",
+    "name": "Adobe Lightroom Classic",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Darktable",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.darktable.org/"
+      },
+      {
+        "name": "Shotwell",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://wiki.gnome.org/Apps/Shotwell"
+      },
+      {
+        "name": "RawTherapee",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://rawtherapee.com/"
+      }
+    ]
+  },
+  {
+    "id": "canva-pro",
+    "name": "Canva Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 14.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Canva Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "Pixlr",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pixlr.com/"
+      },
+      {
+        "name": "Desygner",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://desygner.com/"
+      }
+    ]
+  },
+  {
+    "id": "figma-pro",
+    "name": "Figma Professional",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Lunacy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://icons8.com/lunacy"
+      }
+    ]
+  },
+  {
+    "id": "sketch",
+    "name": "Sketch",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Figma Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://penpot.app/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-xd",
+    "name": "Adobe XD",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Framer",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "snagit",
+    "name": "Snagit",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 62.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "ShareX",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://getsharex.com/"
+      },
+      {
+        "name": "Flameshot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://flameshot.org/"
+      },
+      {
+        "name": "Greenshot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://getgreenshot.org/"
+      }
+    ]
+  },
+  {
+    "id": "picsart-gold",
+    "name": "PicsArt Gold",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.66,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gimp.org/"
+      },
+      {
+        "name": "Photopea",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.photopea.com/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-spark",
+    "name": "Adobe Express",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Canva Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "Desygner",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://desygner.com/"
+      },
+      {
+        "name": "Pixlr",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pixlr.com/"
+      }
+    ]
+  },
+  {
+    "id": "coreldraw",
+    "name": "CorelDRAW",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 25.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Inkscape",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://inkscape.org/"
+      },
+      {
+        "name": "Affinity Designer",
+        "type": "one-time",
+        "cost": 69.99,
+        "currency": "$",
+        "link": "https://affinity.serif.com/designer/"
+      }
+    ]
+  },
+  {
+    "id": "clip-studio",
+    "name": "Clip Studio Paint Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.49,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Krita",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://krita.org/"
+      },
+      {
+        "name": "MediBang",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://medibangpaint.com/"
+      },
+      {
+        "name": "FireAlpaca",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://firealpaca.com/"
+      }
+    ]
+  },
+  {
+    "id": "procreate-dream",
+    "name": "Procreate Dreams",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Krita",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://krita.org/"
+      },
+      {
+        "name": "OpenToonz",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://opentoonz.github.io/"
+      },
+      {
+        "name": "Pencil2D",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.pencil2d.org/"
+      }
+    ]
+  },
+  {
+    "id": "luminar-neo",
+    "name": "Luminar Neo",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Darktable",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.darktable.org/"
+      },
+      {
+        "name": "RawTherapee",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://rawtherapee.com/"
+      },
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gimp.org/"
+      }
+    ]
+  },
+  {
+    "id": "photoroom",
+    "name": "PhotoRoom Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Remove.bg Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.remove.bg/"
+      },
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gimp.org/"
+      },
+      {
+        "name": "Photopea",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.photopea.com/"
+      }
+    ]
+  },
+  {
+    "id": "vectorize",
+    "name": "Vectorize Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 14.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Inkscape",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://inkscape.org/"
+      },
+      {
+        "name": "Vectorizer.io",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://vectorizer.io/"
+      },
+      {
+        "name": "Vector Magic",
+        "type": "one-time",
+        "cost": 295,
+        "currency": "$",
+        "link": "https://vectormagic.com/"
+      }
+    ]
+  },
+  {
+    "id": "marvelapp",
+    "name": "Marvel Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 12.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Framer",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "zeplin",
+    "name": "Zeplin Professional",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 12.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma Dev Mode",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Avocode Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://avocode.com/"
+      }
+    ]
+  },
+  {
+    "id": "invision",
+    "name": "InVision Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Figma",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Framer",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "stencil",
+    "name": "Stencil Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Canva Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "Crello",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://crello.com/"
+      },
+      {
+        "name": "Pixlr",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pixlr.com/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-premiere",
+    "name": "Adobe Premiere Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 22.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "OpenShot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.openshot.org/"
+      },
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.capcut.com/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-ae",
+    "name": "Adobe After Effects",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 22.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Fusion",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blackmagicdesign.com/"
+      },
+      {
+        "name": "Natron",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://natrongithub.github.io/"
+      },
+      {
+        "name": "Blender",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blender.org/"
+      }
+    ]
+  },
+  {
+    "id": "camtasia",
+    "name": "Camtasia",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 33.25,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "OBS Studio",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://obsproject.com/"
+      },
+      {
+        "name": "ShareX",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://getsharex.com/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      }
+    ]
+  },
+  {
+    "id": "screenflow",
+    "name": "ScreenFlow",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 12.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "OBS Studio",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://obsproject.com/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "Shotcut",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://shotcut.org/"
+      }
+    ]
+  },
+  {
+    "id": "vimeo-pro",
+    "name": "Vimeo Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 20.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "PeerTube",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://joinpeertube.org/"
+      },
+      {
+        "name": "Dailymotion",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.dailymotion.com/"
+      }
+    ]
+  },
+  {
+    "id": "animoto",
+    "name": "Animoto Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 16.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Canva Video",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.capcut.com/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      }
+    ]
+  },
+  {
+    "id": "invideo",
+    "name": "InVideo Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 30.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.capcut.com/"
+      },
+      {
+        "name": "Canva Video",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      }
+    ]
+  },
+  {
+    "id": "descript",
+    "name": "Descript Creator",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 24.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Audacity",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.audacityteam.org/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "OBS",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://obsproject.com/"
+      }
+    ]
+  },
+  {
+    "id": "clipchamp",
+    "name": "Clipchamp Premium",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 13.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.capcut.com/"
+      }
+    ]
+  },
+  {
+    "id": "sony-vegas",
+    "name": "Sony Vegas Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 23.75,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "Shotcut",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://shotcut.org/"
+      }
+    ]
+  },
+  {
+    "id": "filmora",
+    "name": "Filmora X",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "OpenShot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.openshot.org/"
+      }
+    ]
+  },
+  {
+    "id": "loom-pro",
+    "name": "Loom Business",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "OBS Studio",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://obsproject.com/"
+      },
+      {
+        "name": "ShareX",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://getsharex.com/"
+      },
+      {
+        "name": "Screenity",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://github.com/alyssaxuu/screenity"
+      }
+    ]
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify Premium",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 11.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Deezer Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.deezer.com/"
+      },
+      {
+        "name": "FreeTube",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://freetubeapp.io/"
+      }
+    ]
+  },
+  {
+    "id": "apple-music",
+    "name": "Apple Music",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 10.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Spotify Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://spotify.com/"
+      },
+      {
+        "name": "VLC",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.videolan.org/"
+      }
+    ]
+  },
+  {
+    "id": "tidal",
+    "name": "Tidal HiFi",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 11.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Spotify Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://spotify.com/"
+      },
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Deezer",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.deezer.com/"
+      }
+    ]
+  },
+  {
+    "id": "soundcloud-go",
+    "name": "SoundCloud Go+",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "SoundCloud Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://soundcloud.com/"
+      },
+      {
+        "name": "Bandcamp",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bandcamp.com/"
+      }
+    ]
+  },
+  {
+    "id": "amazon-music",
+    "name": "Amazon Music Unlimited",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Spotify Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://spotify.com/"
+      },
+      {
+        "name": "Deezer",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.deezer.com/"
+      }
+    ]
+  },
+  {
+    "id": "ableton",
+    "name": "Ableton Live Suite",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 79.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "LMMS",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://lmms.io/"
+      },
+      {
+        "name": "Ardour",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://ardour.org/"
+      },
+      {
+        "name": "Cakewalk",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.bandlab.com/products/cakewalk"
+      }
+    ]
+  },
+  {
+    "id": "fl-studio",
+    "name": "FL Studio All Plugins",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 53.25,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "LMMS",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://lmms.io/"
+      },
+      {
+        "name": "Ardour",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://ardour.org/"
+      },
+      {
+        "name": "GarageBand",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.apple.com/garageband/"
+      }
+    ]
+  },
+  {
+    "id": "splice",
+    "name": "Splice Sounds",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Freesound",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://freesound.org/"
+      },
+      {
+        "name": "Looperman",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.looperman.com/"
+      },
+      {
+        "name": "ccMixter",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "http://ccmixter.org/"
+      }
+    ]
+  },
+  {
+    "id": "epidemic-sound",
+    "name": "Epidemic Sound",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "FreeMusicArchive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://freemusicarchive.org/"
+      },
+      {
+        "name": "ccMixter",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "http://ccmixter.org/"
+      },
+      {
+        "name": "YouTube Audio Library",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://studio.youtube.com/"
+      }
+    ]
+  },
+  {
+    "id": "distrokid",
+    "name": "DistroKid",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 22.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "RouteNote Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://routenote.com/"
+      },
+      {
+        "name": "Amuse Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://amuse.io/"
+      },
+      {
+        "name": "SoundOn",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://artists.tiktok.com/"
+      }
+    ]
+  }
+]

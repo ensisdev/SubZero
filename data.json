@@ -1,0 +1,6772 @@
+[
+  {
+    "id": "adobe-ps",
+    "name": "Adobe Photoshop",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.99,
+        "TRY": 747.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Affinity Photo",
+        "type": "one-time",
+        "cost": {
+          "USD": 69.99,
+          "TRY": 2274.6749999999997
+        },
+        "link": "https://affinity.serif.com/photo/"
+      },
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gimp.org/"
+      },
+      {
+        "name": "Photopea",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.photopea.com/"
+      },
+      {
+        "name": "Krita",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://krita.org/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-ai",
+    "name": "Adobe Illustrator",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.99,
+        "TRY": 747.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Affinity Designer",
+        "type": "one-time",
+        "cost": {
+          "USD": 69.99,
+          "TRY": 2274.6749999999997
+        },
+        "link": "https://affinity.serif.com/designer/"
+      },
+      {
+        "name": "Inkscape",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://inkscape.org/"
+      },
+      {
+        "name": "Vectornator",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.vectornator.io/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-id",
+    "name": "Adobe InDesign",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.99,
+        "TRY": 747.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Affinity Publisher",
+        "type": "one-time",
+        "cost": {
+          "USD": 69.99,
+          "TRY": 2274.6749999999997
+        },
+        "link": "https://affinity.serif.com/publisher/"
+      },
+      {
+        "name": "Scribus",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.scribus.net/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-lr",
+    "name": "Adobe Lightroom",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Darktable",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.darktable.org/"
+      },
+      {
+        "name": "RawTherapee",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://rawtherapee.com/"
+      },
+      {
+        "name": "digiKam",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.digikam.org/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-lr-classic",
+    "name": "Adobe Lightroom Classic",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Darktable",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.darktable.org/"
+      },
+      {
+        "name": "Shotwell",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://wiki.gnome.org/Apps/Shotwell"
+      },
+      {
+        "name": "RawTherapee",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://rawtherapee.com/"
+      }
+    ]
+  },
+  {
+    "id": "canva-pro",
+    "name": "Canva Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 14.99,
+        "TRY": 487.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Canva Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "Pixlr",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pixlr.com/"
+      },
+      {
+        "name": "Desygner",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://desygner.com/"
+      }
+    ]
+  },
+  {
+    "id": "figma-pro",
+    "name": "Figma Professional",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Lunacy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://icons8.com/lunacy"
+      }
+    ]
+  },
+  {
+    "id": "sketch",
+    "name": "Sketch",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.0,
+        "TRY": 292.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Figma Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://penpot.app/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-xd",
+    "name": "Adobe XD",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Framer",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "snagit",
+    "name": "Snagit",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 62.99,
+        "TRY": 2047.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "ShareX",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://getsharex.com/"
+      },
+      {
+        "name": "Flameshot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://flameshot.org/"
+      },
+      {
+        "name": "Greenshot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://getgreenshot.org/"
+      }
+    ]
+  },
+  {
+    "id": "picsart-gold",
+    "name": "PicsArt Gold",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.66,
+        "TRY": 151.45000000000002
+      }
+    },
+    "alternatives": [
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gimp.org/"
+      },
+      {
+        "name": "Photopea",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.photopea.com/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-spark",
+    "name": "Adobe Express",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Canva Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "Desygner",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://desygner.com/"
+      },
+      {
+        "name": "Pixlr",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pixlr.com/"
+      }
+    ]
+  },
+  {
+    "id": "coreldraw",
+    "name": "CorelDRAW",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 25.0,
+        "TRY": 812.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Inkscape",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://inkscape.org/"
+      },
+      {
+        "name": "Affinity Designer",
+        "type": "one-time",
+        "cost": {
+          "USD": 69.99,
+          "TRY": 2274.6749999999997
+        },
+        "link": "https://affinity.serif.com/designer/"
+      }
+    ]
+  },
+  {
+    "id": "clip-studio",
+    "name": "Clip Studio Paint Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.49,
+        "TRY": 145.925
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Krita",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://krita.org/"
+      },
+      {
+        "name": "MediBang",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://medibangpaint.com/"
+      },
+      {
+        "name": "FireAlpaca",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://firealpaca.com/"
+      }
+    ]
+  },
+  {
+    "id": "procreate-dream",
+    "name": "Procreate Dreams",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Krita",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://krita.org/"
+      },
+      {
+        "name": "OpenToonz",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://opentoonz.github.io/"
+      },
+      {
+        "name": "Pencil2D",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.pencil2d.org/"
+      }
+    ]
+  },
+  {
+    "id": "luminar-neo",
+    "name": "Luminar Neo",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Darktable",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.darktable.org/"
+      },
+      {
+        "name": "RawTherapee",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://rawtherapee.com/"
+      },
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gimp.org/"
+      }
+    ]
+  },
+  {
+    "id": "photoroom",
+    "name": "PhotoRoom Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Remove.bg Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.remove.bg/"
+      },
+      {
+        "name": "GIMP",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gimp.org/"
+      },
+      {
+        "name": "Photopea",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.photopea.com/"
+      }
+    ]
+  },
+  {
+    "id": "vectorize",
+    "name": "Vectorize Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 14.99,
+        "TRY": 487.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Inkscape",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://inkscape.org/"
+      },
+      {
+        "name": "Vectorizer.io",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://vectorizer.io/"
+      },
+      {
+        "name": "Vector Magic",
+        "type": "one-time",
+        "cost": {
+          "USD": 295.0,
+          "TRY": 9587.5
+        },
+        "link": "https://vectormagic.com/"
+      }
+    ]
+  },
+  {
+    "id": "marvelapp",
+    "name": "Marvel Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.0,
+        "TRY": 390.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Framer",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "zeplin",
+    "name": "Zeplin Professional",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.0,
+        "TRY": 390.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Figma Dev Mode",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Avocode Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://avocode.com/"
+      }
+    ]
+  },
+  {
+    "id": "invision",
+    "name": "InVision Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Figma",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://figma.com/"
+      },
+      {
+        "name": "Penpot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://penpot.app/"
+      },
+      {
+        "name": "Framer",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://framer.com/"
+      }
+    ]
+  },
+  {
+    "id": "stencil",
+    "name": "Stencil Pro",
+    "category": "Design",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.0,
+        "TRY": 292.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Canva Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "Crello",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://crello.com/"
+      },
+      {
+        "name": "Pixlr",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pixlr.com/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-premiere",
+    "name": "Adobe Premiere Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.99,
+        "TRY": 747.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "OpenShot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.openshot.org/"
+      },
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.capcut.com/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-ae",
+    "name": "Adobe After Effects",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.99,
+        "TRY": 747.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Fusion",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blackmagicdesign.com/"
+      },
+      {
+        "name": "Natron",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://natrongithub.github.io/"
+      },
+      {
+        "name": "Blender",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blender.org/"
+      }
+    ]
+  },
+  {
+    "id": "camtasia",
+    "name": "Camtasia",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 33.25,
+        "TRY": 1080.625
+      }
+    },
+    "alternatives": [
+      {
+        "name": "OBS Studio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsproject.com/"
+      },
+      {
+        "name": "ShareX",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://getsharex.com/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      }
+    ]
+  },
+  {
+    "id": "screenflow",
+    "name": "ScreenFlow",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.0,
+        "TRY": 390.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "OBS Studio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsproject.com/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "Shotcut",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://shotcut.org/"
+      }
+    ]
+  },
+  {
+    "id": "vimeo-pro",
+    "name": "Vimeo Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "PeerTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://joinpeertube.org/"
+      },
+      {
+        "name": "Dailymotion",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.dailymotion.com/"
+      }
+    ]
+  },
+  {
+    "id": "animoto",
+    "name": "Animoto Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 16.0,
+        "TRY": 520.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Canva Video",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.capcut.com/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      }
+    ]
+  },
+  {
+    "id": "invideo",
+    "name": "InVideo Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 30.0,
+        "TRY": 975.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.capcut.com/"
+      },
+      {
+        "name": "Canva Video",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://canva.com/"
+      },
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      }
+    ]
+  },
+  {
+    "id": "descript",
+    "name": "Descript Creator",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 24.0,
+        "TRY": 780.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Audacity",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.audacityteam.org/"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "OBS",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsproject.com/"
+      }
+    ]
+  },
+  {
+    "id": "clipchamp",
+    "name": "Clipchamp Premium",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 13.0,
+        "TRY": 422.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "CapCut",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.capcut.com/"
+      }
+    ]
+  },
+  {
+    "id": "sony-vegas",
+    "name": "Sony Vegas Pro",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 23.75,
+        "TRY": 771.875
+      }
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "Shotcut",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://shotcut.org/"
+      }
+    ]
+  },
+  {
+    "id": "filmora",
+    "name": "Filmora X",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "DaVinci Resolve",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.blackmagicdesign.com/products/davinciresolve"
+      },
+      {
+        "name": "Kdenlive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kdenlive.org/"
+      },
+      {
+        "name": "OpenShot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.openshot.org/"
+      }
+    ]
+  },
+  {
+    "id": "loom-pro",
+    "name": "Loom Business",
+    "category": "Video",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "OBS Studio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsproject.com/"
+      },
+      {
+        "name": "ShareX",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://getsharex.com/"
+      },
+      {
+        "name": "Screenity",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/alyssaxuu/screenity"
+      }
+    ]
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify Premium",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 11.99,
+        "TRY": 389.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Deezer Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.deezer.com/"
+      },
+      {
+        "name": "FreeTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://freetubeapp.io/"
+      }
+    ]
+  },
+  {
+    "id": "apple-music",
+    "name": "Apple Music",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.99,
+        "TRY": 357.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Spotify Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://spotify.com/"
+      },
+      {
+        "name": "VLC",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.videolan.org/"
+      }
+    ]
+  },
+  {
+    "id": "tidal",
+    "name": "Tidal HiFi",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 11.0,
+        "TRY": 357.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Spotify Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://spotify.com/"
+      },
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Deezer",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.deezer.com/"
+      }
+    ]
+  },
+  {
+    "id": "soundcloud-go",
+    "name": "SoundCloud Go+",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "SoundCloud Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://soundcloud.com/"
+      },
+      {
+        "name": "Bandcamp",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bandcamp.com/"
+      }
+    ]
+  },
+  {
+    "id": "amazon-music",
+    "name": "Amazon Music Unlimited",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Music",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://music.youtube.com/"
+      },
+      {
+        "name": "Spotify Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://spotify.com/"
+      },
+      {
+        "name": "Deezer",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.deezer.com/"
+      }
+    ]
+  },
+  {
+    "id": "ableton",
+    "name": "Ableton Live Suite",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 79.99,
+        "TRY": 2599.6749999999997
+      }
+    },
+    "alternatives": [
+      {
+        "name": "LMMS",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://lmms.io/"
+      },
+      {
+        "name": "Ardour",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ardour.org/"
+      },
+      {
+        "name": "Cakewalk",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.bandlab.com/products/cakewalk"
+      }
+    ]
+  },
+  {
+    "id": "fl-studio",
+    "name": "FL Studio All Plugins",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 53.25,
+        "TRY": 1730.625
+      }
+    },
+    "alternatives": [
+      {
+        "name": "LMMS",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://lmms.io/"
+      },
+      {
+        "name": "Ardour",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ardour.org/"
+      },
+      {
+        "name": "GarageBand",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.apple.com/garageband/"
+      }
+    ]
+  },
+  {
+    "id": "splice",
+    "name": "Splice Sounds",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Freesound",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://freesound.org/"
+      },
+      {
+        "name": "Looperman",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.looperman.com/"
+      },
+      {
+        "name": "ccMixter",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "http://ccmixter.org/"
+      }
+    ]
+  },
+  {
+    "id": "epidemic-sound",
+    "name": "Epidemic Sound",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "FreeMusicArchive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://freemusicarchive.org/"
+      },
+      {
+        "name": "ccMixter",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "http://ccmixter.org/"
+      },
+      {
+        "name": "YouTube Audio Library",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://studio.youtube.com/"
+      }
+    ]
+  },
+  {
+    "id": "distrokid",
+    "name": "DistroKid",
+    "category": "Music",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.99,
+        "TRY": 747.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "RouteNote Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://routenote.com/"
+      },
+      {
+        "name": "Amuse Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://amuse.io/"
+      },
+      {
+        "name": "SoundOn",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://artists.tiktok.com/"
+      }
+    ]
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix Standard",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.49,
+        "TRY": 503.425
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Crackle",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.crackle.com/"
+      }
+    ]
+  },
+  {
+    "id": "disney-plus",
+    "name": "Disney+",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 8.0,
+        "TRY": 260.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Plex",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.plex.tv/"
+      }
+    ]
+  },
+  {
+    "id": "hbo-max",
+    "name": "HBO Max",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.99,
+        "TRY": 519.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "Crackle",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.crackle.com/"
+      }
+    ]
+  },
+  {
+    "id": "hulu",
+    "name": "Hulu",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 17.99,
+        "TRY": 584.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Peacock Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.peacocktv.com/"
+      }
+    ]
+  },
+  {
+    "id": "amazon-prime",
+    "name": "Amazon Prime Video",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 8.99,
+        "TRY": 292.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      }
+    ]
+  },
+  {
+    "id": "youtube-premium",
+    "name": "YouTube Premium",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 13.99,
+        "TRY": 454.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "FreeTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://freetubeapp.io/"
+      },
+      {
+        "name": "NewPipe",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://newpipe.net/"
+      },
+      {
+        "name": "uBlock Origin",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ublockorigin.com/"
+      }
+    ]
+  },
+  {
+    "id": "crunchyroll",
+    "name": "Crunchyroll Premium",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "9anime",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://9anime.to/"
+      },
+      {
+        "name": "Zoro.to",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://zoro.to/"
+      },
+      {
+        "name": "Aniwatch",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://aniwatch.to/"
+      }
+    ]
+  },
+  {
+    "id": "curiosity-stream",
+    "name": "Curiosity Stream",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "Documentary Heaven",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://documentaryheaven.com/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      }
+    ]
+  },
+  {
+    "id": "mubi",
+    "name": "MUBI",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.99,
+        "TRY": 422.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Documentary Heaven",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://documentaryheaven.com/"
+      }
+    ]
+  },
+  {
+    "id": "apple-tv",
+    "name": "Apple TV+",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "Plex",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.plex.tv/"
+      }
+    ]
+  },
+  {
+    "id": "paramount-plus",
+    "name": "Paramount+",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.99,
+        "TRY": 194.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Peacock",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.peacocktv.com/"
+      }
+    ]
+  },
+  {
+    "id": "peacock",
+    "name": "Peacock Premium",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 7.99,
+        "TRY": 259.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Crackle",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.crackle.com/"
+      }
+    ]
+  },
+  {
+    "id": "showtime",
+    "name": "Showtime",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.99,
+        "TRY": 357.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "Crackle",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.crackle.com/"
+      }
+    ]
+  },
+  {
+    "id": "discovery-plus",
+    "name": "Discovery+",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Documentary Heaven",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://documentaryheaven.com/"
+      }
+    ]
+  },
+  {
+    "id": "fubo-tv",
+    "name": "FuboTV",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 74.99,
+        "TRY": 2437.1749999999997
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      },
+      {
+        "name": "FreeCast",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.freecast.com/"
+      }
+    ]
+  },
+  {
+    "id": "philo",
+    "name": "Philo",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 25.0,
+        "TRY": 812.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "Stremio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.stremio.com/"
+      }
+    ]
+  },
+  {
+    "id": "sling-tv",
+    "name": "Sling TV Blue",
+    "category": "Entertainment",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 40.0,
+        "TRY": 1300.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Pluto TV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pluto.tv/"
+      },
+      {
+        "name": "Tubi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tubitv.com/"
+      },
+      {
+        "name": "FreeCast",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.freecast.com/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "LibreOffice",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.libreoffice.org/"
+      },
+      {
+        "name": "Google Docs",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://docs.google.com/"
+      },
+      {
+        "name": "OnlyOffice",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.onlyoffice.com/"
+      }
+    ]
+  },
+  {
+    "id": "notion-plus",
+    "name": "Notion Plus",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.0,
+        "TRY": 325.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Obsidian",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsidian.md/"
+      },
+      {
+        "name": "AppFlowy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.appflowy.io/"
+      },
+      {
+        "name": "Logseq",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://logseq.com/"
+      }
+    ]
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote Professional",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 14.99,
+        "TRY": 487.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Joplin",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://joplinapp.org/"
+      },
+      {
+        "name": "Obsidian",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsidian.md/"
+      },
+      {
+        "name": "Standard Notes",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://standardnotes.com/"
+      }
+    ]
+  },
+  {
+    "id": "jira",
+    "name": "Jira Standard",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 8.15,
+        "TRY": 264.875
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Plane",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://plane.so/"
+      },
+      {
+        "name": "Taiga",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://taiga.io/"
+      },
+      {
+        "name": "Linear Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://linear.app/"
+      }
+    ]
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist Pro",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.0,
+        "TRY": 162.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "TickTick Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ticktick.com/"
+      },
+      {
+        "name": "Tasks.org",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tasks.org/"
+      },
+      {
+        "name": "Microsoft To Do",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://todo.microsoft.com/"
+      }
+    ]
+  },
+  {
+    "id": "monday",
+    "name": "Monday.com Basic",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.0,
+        "TRY": 292.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Trello",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://trello.com/"
+      },
+      {
+        "name": "Asana Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://asana.com/"
+      },
+      {
+        "name": "Planka",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://planka.app/"
+      }
+    ]
+  },
+  {
+    "id": "asana",
+    "name": "Asana Premium",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 13.49,
+        "TRY": 438.425
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Trello",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://trello.com/"
+      },
+      {
+        "name": "Plane",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://plane.so/"
+      },
+      {
+        "name": "Taiga",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://taiga.io/"
+      }
+    ]
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp Unlimited",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 7.0,
+        "TRY": 227.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Plane",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://plane.so/"
+      },
+      {
+        "name": "Trello",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://trello.com/"
+      },
+      {
+        "name": "Linear",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://linear.app/"
+      }
+    ]
+  },
+  {
+    "id": "1password",
+    "name": "1Password",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 2.99,
+        "TRY": 97.17500000000001
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Proton Pass",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/pass"
+      }
+    ]
+  },
+  {
+    "id": "lastpass",
+    "name": "LastPass Premium",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 3.0,
+        "TRY": 97.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://keepassxc.org/"
+      }
+    ]
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox Plus",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 11.99,
+        "TRY": 389.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Nextcloud",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://nextcloud.com/"
+      },
+      {
+        "name": "Syncthing",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://syncthing.net/"
+      },
+      {
+        "name": "Proton Drive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/drive"
+      }
+    ]
+  },
+  {
+    "id": "google-one",
+    "name": "Google One 100GB",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 2.99,
+        "TRY": 97.17500000000001
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Nextcloud",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://nextcloud.com/"
+      },
+      {
+        "name": "Mega 20GB",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://mega.io/"
+      }
+    ]
+  },
+  {
+    "id": "box",
+    "name": "Box Personal Pro",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.0,
+        "TRY": 325.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Nextcloud",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://nextcloud.com/"
+      },
+      {
+        "name": "Syncthing",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://syncthing.net/"
+      },
+      {
+        "name": "Proton Drive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/drive"
+      }
+    ]
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable Pro",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "NocoDB",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://nocodb.com/"
+      },
+      {
+        "name": "Baserow",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://baserow.io/"
+      },
+      {
+        "name": "Grist",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.getgrist.com/"
+      }
+    ]
+  },
+  {
+    "id": "miro",
+    "name": "Miro Team",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.0,
+        "TRY": 325.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Excalidraw",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://excalidraw.com/"
+      },
+      {
+        "name": "tldraw",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.tldraw.com/"
+      },
+      {
+        "name": "Miro Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://miro.com/"
+      }
+    ]
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence Standard",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.75,
+        "TRY": 186.875
+      }
+    },
+    "alternatives": [
+      {
+        "name": "BookStack",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.bookstackapp.com/"
+      },
+      {
+        "name": "Wiki.js",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://js.wiki/"
+      },
+      {
+        "name": "MediaWiki",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.mediawiki.org/"
+      }
+    ]
+  },
+  {
+    "id": "trello-premium",
+    "name": "Trello Premium",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.0,
+        "TRY": 162.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Trello Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://trello.com/"
+      },
+      {
+        "name": "Planka",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://planka.app/"
+      },
+      {
+        "name": "Kanboard",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kanboard.org/"
+      }
+    ]
+  },
+  {
+    "id": "hubspot-crm",
+    "name": "HubSpot Starter",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 45.0,
+        "TRY": 1462.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "SuiteCRM",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://suitecrm.com/"
+      },
+      {
+        "name": "Odoo Community",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.odoo.com/"
+      },
+      {
+        "name": "EspoCRM",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.espocrm.com/"
+      }
+    ]
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier Professional",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 49.0,
+        "TRY": 1592.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "n8n",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://n8n.io/"
+      },
+      {
+        "name": "Make Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.make.com/"
+      },
+      {
+        "name": "Huginn",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/huginn/huginn"
+      }
+    ]
+  },
+  {
+    "id": "calendly",
+    "name": "Calendly Standard",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.0,
+        "TRY": 325.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Cal.com",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://cal.com/"
+      },
+      {
+        "name": "Calendso",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://cal.com/"
+      },
+      {
+        "name": "SimplyBook Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://simplybook.me/"
+      }
+    ]
+  },
+  {
+    "id": "otter-ai",
+    "name": "Otter.ai Pro",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 16.99,
+        "TRY": 552.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "oTranscribe",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://otranscribe.com/"
+      },
+      {
+        "name": "Whisper (Local)",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/openai/whisper"
+      },
+      {
+        "name": "Speeko Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.speeko.co/"
+      }
+    ]
+  },
+  {
+    "id": "reclaim-ai",
+    "name": "Reclaim.ai Starter",
+    "category": "Productivity",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 8.0,
+        "TRY": 260.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Cal.com",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://cal.com/"
+      },
+      {
+        "name": "Fantastical Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://flexibits.com/"
+      },
+      {
+        "name": "Google Calendar",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://calendar.google.com/"
+      }
+    ]
+  },
+  {
+    "id": "chatgpt-plus",
+    "name": "ChatGPT Plus",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Claude Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://claude.ai/"
+      },
+      {
+        "name": "Gemini Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://gemini.google.com/"
+      },
+      {
+        "name": "LM Studio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://lmstudio.ai/"
+      },
+      {
+        "name": "Ollama",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ollama.ai/"
+      }
+    ]
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.0,
+        "TRY": 325.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Codeium",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://codeium.com/"
+      },
+      {
+        "name": "Supermaven",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://supermaven.com/"
+      },
+      {
+        "name": "Continue Dev",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://continue.dev/"
+      }
+    ]
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 30.0,
+        "TRY": 975.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Stable Diffusion",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://stability.ai/"
+      },
+      {
+        "name": "Fooocus",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/lllyasviel/Fooocus"
+      },
+      {
+        "name": "ComfyUI",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/comfyanonymous/ComfyUI"
+      }
+    ]
+  },
+  {
+    "id": "claude-pro",
+    "name": "Claude Pro",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "ChatGPT Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://chat.openai.com/"
+      },
+      {
+        "name": "Gemini",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://gemini.google.com/"
+      },
+      {
+        "name": "LM Studio",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://lmstudio.ai/"
+      }
+    ]
+  },
+  {
+    "id": "gemini-advanced",
+    "name": "Gemini Advanced",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 19.99,
+        "TRY": 649.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "ChatGPT Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://chat.openai.com/"
+      },
+      {
+        "name": "Claude Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://claude.ai/"
+      },
+      {
+        "name": "Mistral",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://chat.mistral.ai/"
+      }
+    ]
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper AI",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 49.0,
+        "TRY": 1592.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Claude Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://claude.ai/"
+      },
+      {
+        "name": "ChatGPT Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://chat.openai.com/"
+      },
+      {
+        "name": "OpenHermes",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://huggingface.co/"
+      }
+    ]
+  },
+  {
+    "id": "copy-ai",
+    "name": "Copy.ai Pro",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 36.0,
+        "TRY": 1170.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Claude Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://claude.ai/"
+      },
+      {
+        "name": "ChatGPT Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://chat.openai.com/"
+      },
+      {
+        "name": "Writesonic Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://writesonic.com/"
+      }
+    ]
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly Premium",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.0,
+        "TRY": 390.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "LanguageTool",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://languagetool.org/"
+      },
+      {
+        "name": "Hemingway App",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://hemingwayapp.com/"
+      },
+      {
+        "name": "ProWritingAid Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://prowritingaid.com/"
+      }
+    ]
+  },
+  {
+    "id": "runway",
+    "name": "Runway ML",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Stable Diffusion",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://stability.ai/"
+      },
+      {
+        "name": "ComfyUI",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/comfyanonymous/ComfyUI"
+      },
+      {
+        "name": "Deforum",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://deforum.github.io/"
+      }
+    ]
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 10.0,
+        "TRY": 325.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Obsidian+Ollama",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://obsidian.md/"
+      },
+      {
+        "name": "AppFlowy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.appflowy.io/"
+      }
+    ]
+  },
+  {
+    "id": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Stable Diffusion",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://stability.ai/"
+      },
+      {
+        "name": "Fooocus",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/lllyasviel/Fooocus"
+      },
+      {
+        "name": "Ideogram Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ideogram.ai/"
+      }
+    ]
+  },
+  {
+    "id": "synthesia",
+    "name": "Synthesia Starter",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 22.0,
+        "TRY": 715.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "D-ID Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.d-id.com/"
+      },
+      {
+        "name": "HeyGen Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.heygen.com/"
+      },
+      {
+        "name": "Stable Diffusion",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://stability.ai/"
+      }
+    ]
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs Starter",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.0,
+        "TRY": 162.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Coqui TTS",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://coqui.ai/"
+      },
+      {
+        "name": "Mozilla TTS",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/mozilla/TTS"
+      },
+      {
+        "name": "Bark",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/suno-ai/bark"
+      }
+    ]
+  },
+  {
+    "id": "perplexity-pro",
+    "name": "Perplexity Pro",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Phind",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.phind.com/"
+      },
+      {
+        "name": "You.com",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://you.com/"
+      },
+      {
+        "name": "Kagi Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://kagi.com/"
+      }
+    ]
+  },
+  {
+    "id": "writesonic",
+    "name": "Writesonic Professional",
+    "category": "AI",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 16.0,
+        "TRY": 520.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Claude Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://claude.ai/"
+      },
+      {
+        "name": "ChatGPT Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://chat.openai.com/"
+      },
+      {
+        "name": "OpenHermes",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://huggingface.co/"
+      }
+    ]
+  },
+  {
+    "id": "zoom-pro",
+    "name": "Zoom Pro",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.99,
+        "TRY": 519.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Google Meet",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.google.com/"
+      },
+      {
+        "name": "Jitsi Meet",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "BigBlueButton",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bigbluebutton.org/"
+      }
+    ]
+  },
+  {
+    "id": "slack-pro",
+    "name": "Slack Pro",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 8.75,
+        "TRY": 284.375
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Discord",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://discord.com/"
+      },
+      {
+        "name": "Mattermost",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://mattermost.com/"
+      },
+      {
+        "name": "Rocket.Chat",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://rocket.chat/"
+      }
+    ]
+  },
+  {
+    "id": "ms-teams",
+    "name": "Microsoft Teams Essentials",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.0,
+        "TRY": 130.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Element/Matrix",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://element.io/"
+      },
+      {
+        "name": "Jitsi",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "Rocket.Chat",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://rocket.chat/"
+      }
+    ]
+  },
+  {
+    "id": "discord-nitro",
+    "name": "Discord Nitro",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Discord Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://discord.com/"
+      },
+      {
+        "name": "Revolt.chat",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://revolt.chat/"
+      },
+      {
+        "name": "Guilded",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.guilded.gg/"
+      }
+    ]
+  },
+  {
+    "id": "telegram-premium",
+    "name": "Telegram Premium",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Telegram Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://telegram.org/"
+      },
+      {
+        "name": "Signal",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://signal.org/"
+      },
+      {
+        "name": "Element",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://element.io/"
+      }
+    ]
+  },
+  {
+    "id": "webex",
+    "name": "Cisco Webex",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 25.0,
+        "TRY": 812.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Jitsi Meet",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "Google Meet",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.google.com/"
+      },
+      {
+        "name": "BigBlueButton",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bigbluebutton.org/"
+      }
+    ]
+  },
+  {
+    "id": "ringcentral",
+    "name": "RingCentral Core",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 30.0,
+        "TRY": 975.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Jitsi Meet",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "Google Meet",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://meet.google.com/"
+      },
+      {
+        "name": "3CX Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.3cx.com/"
+      }
+    ]
+  },
+  {
+    "id": "lark",
+    "name": "Lark Standard",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.0,
+        "TRY": 390.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Discord",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://discord.com/"
+      },
+      {
+        "name": "Rocket.Chat",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://rocket.chat/"
+      },
+      {
+        "name": "Mattermost",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://mattermost.com/"
+      }
+    ]
+  },
+  {
+    "id": "nordvpn",
+    "name": "NordVPN",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.49,
+        "TRY": 145.925
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Proton VPN Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://protonvpn.com/"
+      },
+      {
+        "name": "Windscribe 10GB",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://windscribe.com/"
+      },
+      {
+        "name": "Mullvad",
+        "type": "one-time",
+        "cost": {
+          "USD": 5.0,
+          "TRY": 162.5
+        },
+        "link": "https://mullvad.net/"
+      }
+    ]
+  },
+  {
+    "id": "expressvpn",
+    "name": "ExpressVPN",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.95,
+        "TRY": 420.875
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Proton VPN Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://protonvpn.com/"
+      },
+      {
+        "name": "Windscribe",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://windscribe.com/"
+      },
+      {
+        "name": "Wireguard Self-host",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.wireguard.com/"
+      }
+    ]
+  },
+  {
+    "id": "surfshark",
+    "name": "Surfshark Starter",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 2.49,
+        "TRY": 80.92500000000001
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Proton VPN Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://protonvpn.com/"
+      },
+      {
+        "name": "Windscribe",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://windscribe.com/"
+      },
+      {
+        "name": "WARP by Cloudflare",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://one.one.one.one/"
+      }
+    ]
+  },
+  {
+    "id": "malwarebytes",
+    "name": "Malwarebytes Premium",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 3.75,
+        "TRY": 121.875
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Windows Defender",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.microsoft.com/security"
+      },
+      {
+        "name": "ClamAV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.clamav.net/"
+      },
+      {
+        "name": "Malwarebytes Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.malwarebytes.com/"
+      }
+    ]
+  },
+  {
+    "id": "bitwarden-prem",
+    "name": "Bitwarden Premium",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 0.83,
+        "TRY": 26.974999999999998
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Proton Pass",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/pass"
+      }
+    ]
+  },
+  {
+    "id": "dashlane",
+    "name": "Dashlane Premium",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Proton Pass",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/pass"
+      }
+    ]
+  },
+  {
+    "id": "keeper",
+    "name": "Keeper Security",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.92,
+        "TRY": 159.9
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Vaultwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/dani-garcia/vaultwarden"
+      }
+    ]
+  },
+  {
+    "id": "norton360",
+    "name": "Norton 360 Standard",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.17,
+        "TRY": 135.525
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Windows Defender",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.microsoft.com/security"
+      },
+      {
+        "name": "ClamAV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.clamav.net/"
+      },
+      {
+        "name": "Avast Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.avast.com/"
+      }
+    ]
+  },
+  {
+    "id": "mcafee",
+    "name": "McAfee Total Protection",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Windows Defender",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.microsoft.com/security"
+      },
+      {
+        "name": "Malwarebytes Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.malwarebytes.com/"
+      },
+      {
+        "name": "ClamAV",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.clamav.net/"
+      }
+    ]
+  },
+  {
+    "id": "1password-teams",
+    "name": "1Password Teams",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.0,
+        "TRY": 130.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Vaultwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/dani-garcia/vaultwarden"
+      },
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "Passbolt",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.passbolt.com/"
+      }
+    ]
+  },
+  {
+    "id": "github-team",
+    "name": "GitHub Team",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.0,
+        "TRY": 130.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "GitLab Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://gitlab.com/"
+      },
+      {
+        "name": "Gitea",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://about.gitea.com/"
+      },
+      {
+        "name": "Codeberg",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://codeberg.org/"
+      }
+    ]
+  },
+  {
+    "id": "gitlab-prem",
+    "name": "GitLab Premium",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 29.0,
+        "TRY": 942.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "GitLab Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://gitlab.com/"
+      },
+      {
+        "name": "Gitea",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://about.gitea.com/"
+      },
+      {
+        "name": "Forgejo",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://forgejo.org/"
+      }
+    ]
+  },
+  {
+    "id": "jetbrains",
+    "name": "JetBrains All Products",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 24.9,
+        "TRY": 809.25
+      }
+    },
+    "alternatives": [
+      {
+        "name": "VS Code",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://code.visualstudio.com/"
+      },
+      {
+        "name": "Neovim",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://neovim.io/"
+      },
+      {
+        "name": "Eclipse",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.eclipse.org/"
+      }
+    ]
+  },
+  {
+    "id": "postman",
+    "name": "Postman Basic",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 14.0,
+        "TRY": 455.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Insomnia Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://insomnia.rest/"
+      },
+      {
+        "name": "Hoppscotch",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://hoppscotch.io/"
+      },
+      {
+        "name": "Thunder Client",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.thunderclient.com/"
+      }
+    ]
+  },
+  {
+    "id": "vercel-pro",
+    "name": "Vercel Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Netlify Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.netlify.com/"
+      },
+      {
+        "name": "Cloudflare Pages",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pages.cloudflare.com/"
+      },
+      {
+        "name": "GitHub Pages",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pages.github.com/"
+      }
+    ]
+  },
+  {
+    "id": "linear-team",
+    "name": "Linear Standard",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 8.0,
+        "TRY": 260.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Plane",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://plane.so/"
+      },
+      {
+        "name": "Taiga",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://taiga.io/"
+      },
+      {
+        "name": "Trello",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://trello.com/"
+      }
+    ]
+  },
+  {
+    "id": "datadog",
+    "name": "DataDog Infrastructure",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Prometheus+Grafana",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://prometheus.io/"
+      },
+      {
+        "name": "Netdata",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.netdata.cloud/"
+      },
+      {
+        "name": "Zabbix",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.zabbix.com/"
+      }
+    ]
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry Team",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 26.0,
+        "TRY": 845.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "GlitchTip",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://glitchtip.com/"
+      },
+      {
+        "name": "Highlight.io",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://highlight.io/"
+      },
+      {
+        "name": "Bugsink",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.bugsink.com/"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-teams",
+    "name": "Cloudflare Teams",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 6.0,
+        "TRY": 195.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Nginx+Certbot",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://letsencrypt.org/"
+      },
+      {
+        "name": "Caddy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://caddyserver.com/"
+      },
+      {
+        "name": "Traefik",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://traefik.io/"
+      }
+    ]
+  },
+  {
+    "id": "netlify-pro",
+    "name": "Netlify Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 19.0,
+        "TRY": 617.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Netlify Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.netlify.com/"
+      },
+      {
+        "name": "GitHub Pages",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pages.github.com/"
+      },
+      {
+        "name": "Cloudflare Pages",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pages.cloudflare.com/"
+      }
+    ]
+  },
+  {
+    "id": "railway",
+    "name": "Railway Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 20.0,
+        "TRY": 650.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Fly.io Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://fly.io/"
+      },
+      {
+        "name": "Render Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://render.com/"
+      },
+      {
+        "name": "Oracle Cloud Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.oracle.com/cloud/free/"
+      }
+    ]
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale Scaler",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 39.0,
+        "TRY": 1267.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Supabase Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://supabase.com/"
+      },
+      {
+        "name": "Neon Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://neon.tech/"
+      },
+      {
+        "name": "TiDB Serverless",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tidbcloud.com/"
+      }
+    ]
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 25.0,
+        "TRY": 812.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Supabase Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://supabase.com/"
+      },
+      {
+        "name": "Appwrite",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://appwrite.io/"
+      },
+      {
+        "name": "PocketBase",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://pocketbase.io/"
+      }
+    ]
+  },
+  {
+    "id": "skillshare",
+    "name": "Skillshare Premium",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 13.99,
+        "TRY": 454.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Tutorials",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "MIT OpenCourseWare",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ocw.mit.edu/"
+      },
+      {
+        "name": "freeCodeCamp",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.freecodecamp.org/"
+      }
+    ]
+  },
+  {
+    "id": "udemy-plan",
+    "name": "Udemy Personal Plan",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 19.99,
+        "TRY": 649.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Coursera Audit",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.coursera.org/"
+      },
+      {
+        "name": "edX Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.edx.org/"
+      },
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.khanacademy.org/"
+      }
+    ]
+  },
+  {
+    "id": "duolingo-plus",
+    "name": "Duolingo Plus",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 6.99,
+        "TRY": 227.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Duolingo Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.duolingo.com/"
+      },
+      {
+        "name": "Anki",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://apps.ankiweb.net/"
+      },
+      {
+        "name": "Clozemaster",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.clozemaster.com/"
+      }
+    ]
+  },
+  {
+    "id": "masterclass",
+    "name": "MasterClass",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 15.0,
+        "TRY": 487.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "Coursera Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.coursera.org/"
+      },
+      {
+        "name": "TED Talks",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.ted.com/"
+      }
+    ]
+  },
+  {
+    "id": "brilliant",
+    "name": "Brilliant Premium",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 13.49,
+        "TRY": 438.425
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.khanacademy.org/"
+      },
+      {
+        "name": "3Blue1Brown",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/@3blue1brown"
+      },
+      {
+        "name": "MIT OCW",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ocw.mit.edu/"
+      }
+    ]
+  },
+  {
+    "id": "pluralsight",
+    "name": "Pluralsight",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 29.0,
+        "TRY": 942.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "freeCodeCamp",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.freecodecamp.org/"
+      },
+      {
+        "name": "The Odin Project",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.theodinproject.com/"
+      },
+      {
+        "name": "CS50",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://cs50.harvard.edu/"
+      }
+    ]
+  },
+  {
+    "id": "linkedin-learning",
+    "name": "LinkedIn Learning",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 39.99,
+        "TRY": 1299.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Tutorials",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "Coursera Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.coursera.org/"
+      },
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.khanacademy.org/"
+      }
+    ]
+  },
+  {
+    "id": "codecademy-pro",
+    "name": "Codecademy Pro",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 17.49,
+        "TRY": 568.425
+      }
+    },
+    "alternatives": [
+      {
+        "name": "freeCodeCamp",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.freecodecamp.org/"
+      },
+      {
+        "name": "The Odin Project",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.theodinproject.com/"
+      },
+      {
+        "name": "CS50",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://cs50.harvard.edu/"
+      }
+    ]
+  },
+  {
+    "id": "coursera-plus",
+    "name": "Coursera Plus",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 59.0,
+        "TRY": 1917.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "edX Free Audit",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.edx.org/"
+      },
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.khanacademy.org/"
+      },
+      {
+        "name": "MIT OCW",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ocw.mit.edu/"
+      }
+    ]
+  },
+  {
+    "id": "xbox-game-pass",
+    "name": "Xbox Game Pass Ultimate",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 19.99,
+        "TRY": 649.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Epic Free Games",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.epicgames.com/store/"
+      },
+      {
+        "name": "Steam Free-to-Play",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "GOG Galaxy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gog.com/"
+      }
+    ]
+  },
+  {
+    "id": "ps-plus",
+    "name": "PlayStation Plus Essential",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Epic Free Games",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.epicgames.com/store/"
+      },
+      {
+        "name": "PlayStation Free-to-Play",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.playstation.com/"
+      },
+      {
+        "name": "Itch.io Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://itch.io/"
+      }
+    ]
+  },
+  {
+    "id": "ea-play",
+    "name": "EA Play",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.99,
+        "TRY": 194.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Epic Free Games",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.epicgames.com/store/"
+      },
+      {
+        "name": "Steam F2P",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "Itch.io",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://itch.io/"
+      }
+    ]
+  },
+  {
+    "id": "nintendo-online",
+    "name": "Nintendo Switch Online",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 3.99,
+        "TRY": 129.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Itch.io Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://itch.io/"
+      },
+      {
+        "name": "OpenEmu",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://openemu.org/"
+      },
+      {
+        "name": "RetroArch",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.retroarch.com/"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-now",
+    "name": "NVIDIA GeForce NOW Priority",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Steam Remote Play",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "Parsec Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://parsec.app/"
+      },
+      {
+        "name": "Moonlight Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://moonlight-stream.org/"
+      }
+    ]
+  },
+  {
+    "id": "shadow-gaming",
+    "name": "Shadow Gaming PC",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 29.99,
+        "TRY": 974.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Parsec Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://parsec.app/"
+      },
+      {
+        "name": "Steam Link",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "Moonlight",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://moonlight-stream.org/"
+      }
+    ]
+  },
+  {
+    "id": "kindle-unlimited",
+    "name": "Kindle Unlimited",
+    "category": "Reading",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 11.99,
+        "TRY": 389.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Open Library",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://openlibrary.org/"
+      },
+      {
+        "name": "Project Gutenberg",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gutenberg.org/"
+      },
+      {
+        "name": "Standard Ebooks",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://standardebooks.org/"
+      }
+    ]
+  },
+  {
+    "id": "scribd",
+    "name": "Scribd",
+    "category": "Reading",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 11.99,
+        "TRY": 389.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Open Library",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://openlibrary.org/"
+      },
+      {
+        "name": "Project Gutenberg",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gutenberg.org/"
+      },
+      {
+        "name": "Libby",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://libbyapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "medium",
+    "name": "Medium Membership",
+    "category": "Reading",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.0,
+        "TRY": 162.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Substack Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://substack.com/"
+      },
+      {
+        "name": "Dev.to",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://dev.to/"
+      },
+      {
+        "name": "Hashnode",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://hashnode.com/"
+      }
+    ]
+  },
+  {
+    "id": "ynab",
+    "name": "YNAB",
+    "category": "Finance",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 14.99,
+        "TRY": 487.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "ActualBudget",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://actualbudget.org/"
+      },
+      {
+        "name": "Firefly III",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.firefly-iii.org/"
+      },
+      {
+        "name": "GNUCash",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gnucash.org/"
+      }
+    ]
+  },
+  {
+    "id": "quickbooks",
+    "name": "QuickBooks Simple Start",
+    "category": "Finance",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 30.0,
+        "TRY": 975.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Wave",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.waveapps.com/"
+      },
+      {
+        "name": "GNUCash",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.gnucash.org/"
+      },
+      {
+        "name": "Akaunting",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://akaunting.com/"
+      }
+    ]
+  },
+  {
+    "id": "freshbooks",
+    "name": "FreshBooks Lite",
+    "category": "Finance",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 19.0,
+        "TRY": 617.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Wave",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.waveapps.com/"
+      },
+      {
+        "name": "Invoice Ninja",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.invoiceninja.com/"
+      },
+      {
+        "name": "Akaunting",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://akaunting.com/"
+      }
+    ]
+  },
+  {
+    "id": "cleanmymac",
+    "name": "CleanMyMac X",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "OnyX",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.titanium-software.fr/"
+      },
+      {
+        "name": "BleachBit",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.bleachbit.org/"
+      },
+      {
+        "name": "Disk Diag",
+        "type": "one-time",
+        "cost": {
+          "USD": 9.99,
+          "TRY": 324.675
+        },
+        "link": "https://apps.apple.com/"
+      }
+    ]
+  },
+  {
+    "id": "alfred",
+    "name": "Alfred Powerpack",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 3.75,
+        "TRY": 121.875
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Raycast Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.raycast.com/"
+      },
+      {
+        "name": "ueli",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://ueli.app/"
+      },
+      {
+        "name": "Launchy",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.launchy.net/"
+      }
+    ]
+  },
+  {
+    "id": "pdf-expert",
+    "name": "PDF Expert",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.17,
+        "TRY": 135.525
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Okular",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://okular.kde.org/"
+      },
+      {
+        "name": "PDF24",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.pdf24.org/"
+      },
+      {
+        "name": "LibreOffice Draw",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.libreoffice.org/"
+      }
+    ]
+  },
+  {
+    "id": "fantastical",
+    "name": "Fantastical Premium",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Google Calendar",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://calendar.google.com/"
+      },
+      {
+        "name": "Thunderbird Calendar",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.thunderbird.net/"
+      },
+      {
+        "name": "Proton Calendar",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/calendar"
+      }
+    ]
+  },
+  {
+    "id": "setapp",
+    "name": "Setapp",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Individual apps",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://alternativeto.net/"
+      },
+      {
+        "name": "Open Source alternatives",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://opensource.com/"
+      },
+      {
+        "name": "Homebrew apps",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://brew.sh/"
+      }
+    ]
+  },
+  {
+    "id": "istat-menus",
+    "name": "iStatMenus",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.99,
+        "TRY": 324.675
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Stats (Mac)",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://github.com/exelban/stats"
+      },
+      {
+        "name": "Activity Monitor",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://support.apple.com/"
+      },
+      {
+        "name": "htop",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://htop.dev/"
+      }
+    ]
+  },
+  {
+    "id": "gsuite",
+    "name": "Google Workspace Starter",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 6.0,
+        "TRY": 195.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "ProtonMail Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "Zoho Mail Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.zoho.com/mail/"
+      }
+    ]
+  },
+  {
+    "id": "proton-plus",
+    "name": "Proton Mail Plus",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 4.99,
+        "TRY": 162.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Proton Mail Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "SimpleLogin",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://simplelogin.io/"
+      }
+    ]
+  },
+  {
+    "id": "superhuman",
+    "name": "Superhuman",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 30.0,
+        "TRY": 975.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Thunderbird",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.thunderbird.net/"
+      },
+      {
+        "name": "Proton Mail",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Evolution",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://wiki.gnome.org/Apps/Evolution"
+      }
+    ]
+  },
+  {
+    "id": "fastmail",
+    "name": "Fastmail",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 3.0,
+        "TRY": 97.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "ProtonMail Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "Zoho Mail",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.zoho.com/mail/"
+      }
+    ]
+  },
+  {
+    "id": "hey-email",
+    "name": "HEY Email",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 12.0,
+        "TRY": 390.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Proton Mail Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "Thunderbird",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.thunderbird.net/"
+      }
+    ]
+  },
+  {
+    "id": "icloud-plus",
+    "name": "iCloud+ 50GB",
+    "category": "Cloud",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 0.99,
+        "TRY": 32.175
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Google Drive 15GB",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://drive.google.com/"
+      },
+      {
+        "name": "Mega 20GB",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://mega.io/"
+      },
+      {
+        "name": "Proton Drive",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://proton.me/drive"
+      }
+    ]
+  },
+  {
+    "id": "backblaze",
+    "name": "Backblaze Personal",
+    "category": "Cloud",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 9.0,
+        "TRY": 292.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Duplicati",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.duplicati.com/"
+      },
+      {
+        "name": "Restic",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://restic.net/"
+      },
+      {
+        "name": "Borg Backup",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.borgbackup.org/"
+      }
+    ]
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku Basic",
+    "category": "Hosting",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 5.0,
+        "TRY": 162.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Fly.io Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://fly.io/"
+      },
+      {
+        "name": "Railway Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://railway.app/"
+      },
+      {
+        "name": "Render Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://render.com/"
+      }
+    ]
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean Droplet",
+    "category": "Hosting",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 6.0,
+        "TRY": 195.0
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Oracle Free VPS",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://www.oracle.com/cloud/free/"
+      },
+      {
+        "name": "Google Cloud Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://cloud.google.com/free"
+      },
+      {
+        "name": "Hetzner",
+        "type": "one-time",
+        "cost": {
+          "USD": 4.0,
+          "TRY": 130.0
+        },
+        "link": "https://www.hetzner.com/"
+      }
+    ]
+  },
+  {
+    "id": "wpengine",
+    "name": "WP Engine Starter",
+    "category": "Hosting",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": {
+        "USD": 25.0,
+        "TRY": 812.5
+      }
+    },
+    "alternatives": [
+      {
+        "name": "Coolify",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://coolify.io/"
+      },
+      {
+        "name": "Dokku",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://dokku.com/"
+      },
+      {
+        "name": "WordPress.com Free",
+        "type": "free",
+        "cost": {
+          "USD": 0.0,
+          "TRY": 0.0
+        },
+        "link": "https://wordpress.com/"
+      }
+    ]
+  }
+]

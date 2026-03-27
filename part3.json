@@ -1,0 +1,2246 @@
+[
+  {
+    "id": "zoom-pro",
+    "name": "Zoom Pro",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Google Meet",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.google.com/"
+      },
+      {
+        "name": "Jitsi Meet",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "BigBlueButton",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bigbluebutton.org/"
+      }
+    ]
+  },
+  {
+    "id": "slack-pro",
+    "name": "Slack Pro",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 8.75,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Discord",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://discord.com/"
+      },
+      {
+        "name": "Mattermost",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://mattermost.com/"
+      },
+      {
+        "name": "Rocket.Chat",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://rocket.chat/"
+      }
+    ]
+  },
+  {
+    "id": "ms-teams",
+    "name": "Microsoft Teams Essentials",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Element/Matrix",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://element.io/"
+      },
+      {
+        "name": "Jitsi",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "Rocket.Chat",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://rocket.chat/"
+      }
+    ]
+  },
+  {
+    "id": "discord-nitro",
+    "name": "Discord Nitro",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Discord Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://discord.com/"
+      },
+      {
+        "name": "Revolt.chat",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://revolt.chat/"
+      },
+      {
+        "name": "Guilded",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.guilded.gg/"
+      }
+    ]
+  },
+  {
+    "id": "telegram-premium",
+    "name": "Telegram Premium",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Telegram Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://telegram.org/"
+      },
+      {
+        "name": "Signal",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://signal.org/"
+      },
+      {
+        "name": "Element",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://element.io/"
+      }
+    ]
+  },
+  {
+    "id": "webex",
+    "name": "Cisco Webex",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 25.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Jitsi Meet",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "Google Meet",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.google.com/"
+      },
+      {
+        "name": "BigBlueButton",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bigbluebutton.org/"
+      }
+    ]
+  },
+  {
+    "id": "ringcentral",
+    "name": "RingCentral Core",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 30.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Jitsi Meet",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.jit.si/"
+      },
+      {
+        "name": "Google Meet",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://meet.google.com/"
+      },
+      {
+        "name": "3CX Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.3cx.com/"
+      }
+    ]
+  },
+  {
+    "id": "lark",
+    "name": "Lark Standard",
+    "category": "Communication",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 12.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Discord",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://discord.com/"
+      },
+      {
+        "name": "Rocket.Chat",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://rocket.chat/"
+      },
+      {
+        "name": "Mattermost",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://mattermost.com/"
+      }
+    ]
+  },
+  {
+    "id": "nordvpn",
+    "name": "NordVPN",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.49,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Proton VPN Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://protonvpn.com/"
+      },
+      {
+        "name": "Windscribe 10GB",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://windscribe.com/"
+      },
+      {
+        "name": "Mullvad",
+        "type": "one-time",
+        "cost": 5,
+        "currency": "€",
+        "link": "https://mullvad.net/"
+      }
+    ]
+  },
+  {
+    "id": "expressvpn",
+    "name": "ExpressVPN",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 12.95,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Proton VPN Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://protonvpn.com/"
+      },
+      {
+        "name": "Windscribe",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://windscribe.com/"
+      },
+      {
+        "name": "Wireguard Self-host",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.wireguard.com/"
+      }
+    ]
+  },
+  {
+    "id": "surfshark",
+    "name": "Surfshark Starter",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 2.49,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Proton VPN Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://protonvpn.com/"
+      },
+      {
+        "name": "Windscribe",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://windscribe.com/"
+      },
+      {
+        "name": "WARP by Cloudflare",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://one.one.one.one/"
+      }
+    ]
+  },
+  {
+    "id": "malwarebytes",
+    "name": "Malwarebytes Premium",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 3.75,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Windows Defender",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.microsoft.com/security"
+      },
+      {
+        "name": "ClamAV",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.clamav.net/"
+      },
+      {
+        "name": "Malwarebytes Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.malwarebytes.com/"
+      }
+    ]
+  },
+  {
+    "id": "bitwarden-prem",
+    "name": "Bitwarden Premium",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 0.83,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Proton Pass",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/pass"
+      }
+    ]
+  },
+  {
+    "id": "dashlane",
+    "name": "Dashlane Premium",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Proton Pass",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/pass"
+      }
+    ]
+  },
+  {
+    "id": "keeper",
+    "name": "Keeper Security",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.92,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "KeePassXC",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://keepassxc.org/"
+      },
+      {
+        "name": "Vaultwarden",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://github.com/dani-garcia/vaultwarden"
+      }
+    ]
+  },
+  {
+    "id": "norton360",
+    "name": "Norton 360 Standard",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.17,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Windows Defender",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.microsoft.com/security"
+      },
+      {
+        "name": "ClamAV",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.clamav.net/"
+      },
+      {
+        "name": "Avast Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.avast.com/"
+      }
+    ]
+  },
+  {
+    "id": "mcafee",
+    "name": "McAfee Total Protection",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Windows Defender",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.microsoft.com/security"
+      },
+      {
+        "name": "Malwarebytes Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.malwarebytes.com/"
+      },
+      {
+        "name": "ClamAV",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.clamav.net/"
+      }
+    ]
+  },
+  {
+    "id": "1password-teams",
+    "name": "1Password Teams",
+    "category": "Security",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Vaultwarden",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://github.com/dani-garcia/vaultwarden"
+      },
+      {
+        "name": "Bitwarden",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://bitwarden.com/"
+      },
+      {
+        "name": "Passbolt",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.passbolt.com/"
+      }
+    ]
+  },
+  {
+    "id": "github-team",
+    "name": "GitHub Team",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "GitLab Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://gitlab.com/"
+      },
+      {
+        "name": "Gitea",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://about.gitea.com/"
+      },
+      {
+        "name": "Codeberg",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://codeberg.org/"
+      }
+    ]
+  },
+  {
+    "id": "gitlab-prem",
+    "name": "GitLab Premium",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 29.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "GitLab Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://gitlab.com/"
+      },
+      {
+        "name": "Gitea",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://about.gitea.com/"
+      },
+      {
+        "name": "Forgejo",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://forgejo.org/"
+      }
+    ]
+  },
+  {
+    "id": "jetbrains",
+    "name": "JetBrains All Products",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 24.9,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "VS Code",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://code.visualstudio.com/"
+      },
+      {
+        "name": "Neovim",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://neovim.io/"
+      },
+      {
+        "name": "Eclipse",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.eclipse.org/"
+      }
+    ]
+  },
+  {
+    "id": "postman",
+    "name": "Postman Basic",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 14.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Insomnia Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://insomnia.rest/"
+      },
+      {
+        "name": "Hoppscotch",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://hoppscotch.io/"
+      },
+      {
+        "name": "Thunder Client",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.thunderclient.com/"
+      }
+    ]
+  },
+  {
+    "id": "vercel-pro",
+    "name": "Vercel Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 20.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Netlify Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.netlify.com/"
+      },
+      {
+        "name": "Cloudflare Pages",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pages.cloudflare.com/"
+      },
+      {
+        "name": "GitHub Pages",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pages.github.com/"
+      }
+    ]
+  },
+  {
+    "id": "linear-team",
+    "name": "Linear Standard",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 8.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Plane",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://plane.so/"
+      },
+      {
+        "name": "Taiga",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://taiga.io/"
+      },
+      {
+        "name": "Trello",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://trello.com/"
+      }
+    ]
+  },
+  {
+    "id": "datadog",
+    "name": "DataDog Infrastructure",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Prometheus+Grafana",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://prometheus.io/"
+      },
+      {
+        "name": "Netdata",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.netdata.cloud/"
+      },
+      {
+        "name": "Zabbix",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.zabbix.com/"
+      }
+    ]
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry Team",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 26.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "GlitchTip",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://glitchtip.com/"
+      },
+      {
+        "name": "Highlight.io",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://highlight.io/"
+      },
+      {
+        "name": "Bugsink",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.bugsink.com/"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare-teams",
+    "name": "Cloudflare Teams",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 6.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Nginx+Certbot",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://letsencrypt.org/"
+      },
+      {
+        "name": "Caddy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://caddyserver.com/"
+      },
+      {
+        "name": "Traefik",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://traefik.io/"
+      }
+    ]
+  },
+  {
+    "id": "netlify-pro",
+    "name": "Netlify Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 19.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Netlify Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.netlify.com/"
+      },
+      {
+        "name": "GitHub Pages",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pages.github.com/"
+      },
+      {
+        "name": "Cloudflare Pages",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pages.cloudflare.com/"
+      }
+    ]
+  },
+  {
+    "id": "railway",
+    "name": "Railway Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 20.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Fly.io Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://fly.io/"
+      },
+      {
+        "name": "Render Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://render.com/"
+      },
+      {
+        "name": "Oracle Cloud Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.oracle.com/cloud/free/"
+      }
+    ]
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale Scaler",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 39.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Supabase Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://supabase.com/"
+      },
+      {
+        "name": "Neon Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://neon.tech/"
+      },
+      {
+        "name": "TiDB Serverless",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://tidbcloud.com/"
+      }
+    ]
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase Pro",
+    "category": "Development",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 25.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Supabase Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://supabase.com/"
+      },
+      {
+        "name": "Appwrite",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://appwrite.io/"
+      },
+      {
+        "name": "PocketBase",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://pocketbase.io/"
+      }
+    ]
+  },
+  {
+    "id": "skillshare",
+    "name": "Skillshare Premium",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 13.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Tutorials",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "MIT OpenCourseWare",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://ocw.mit.edu/"
+      },
+      {
+        "name": "freeCodeCamp",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.freecodecamp.org/"
+      }
+    ]
+  },
+  {
+    "id": "udemy-plan",
+    "name": "Udemy Personal Plan",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 19.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Coursera Audit",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.coursera.org/"
+      },
+      {
+        "name": "edX Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.edx.org/"
+      },
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.khanacademy.org/"
+      }
+    ]
+  },
+  {
+    "id": "duolingo-plus",
+    "name": "Duolingo Plus",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 6.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Duolingo Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.duolingo.com/"
+      },
+      {
+        "name": "Anki",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://apps.ankiweb.net/"
+      },
+      {
+        "name": "Clozemaster",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.clozemaster.com/"
+      }
+    ]
+  },
+  {
+    "id": "masterclass",
+    "name": "MasterClass",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 15.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "Coursera Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.coursera.org/"
+      },
+      {
+        "name": "TED Talks",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.ted.com/"
+      }
+    ]
+  },
+  {
+    "id": "brilliant",
+    "name": "Brilliant Premium",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 13.49,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.khanacademy.org/"
+      },
+      {
+        "name": "3Blue1Brown",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://youtube.com/@3blue1brown"
+      },
+      {
+        "name": "MIT OCW",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://ocw.mit.edu/"
+      }
+    ]
+  },
+  {
+    "id": "pluralsight",
+    "name": "Pluralsight",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 29.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "freeCodeCamp",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.freecodecamp.org/"
+      },
+      {
+        "name": "The Odin Project",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.theodinproject.com/"
+      },
+      {
+        "name": "CS50",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://cs50.harvard.edu/"
+      }
+    ]
+  },
+  {
+    "id": "linkedin-learning",
+    "name": "LinkedIn Learning",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 39.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "YouTube Tutorials",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://youtube.com/"
+      },
+      {
+        "name": "Coursera Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.coursera.org/"
+      },
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.khanacademy.org/"
+      }
+    ]
+  },
+  {
+    "id": "codecademy-pro",
+    "name": "Codecademy Pro",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 17.49,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "freeCodeCamp",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.freecodecamp.org/"
+      },
+      {
+        "name": "The Odin Project",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.theodinproject.com/"
+      },
+      {
+        "name": "CS50",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://cs50.harvard.edu/"
+      }
+    ]
+  },
+  {
+    "id": "coursera-plus",
+    "name": "Coursera Plus",
+    "category": "Education",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 59.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "edX Free Audit",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.edx.org/"
+      },
+      {
+        "name": "Khan Academy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.khanacademy.org/"
+      },
+      {
+        "name": "MIT OCW",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://ocw.mit.edu/"
+      }
+    ]
+  },
+  {
+    "id": "xbox-game-pass",
+    "name": "Xbox Game Pass Ultimate",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 19.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Epic Free Games",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.epicgames.com/store/"
+      },
+      {
+        "name": "Steam Free-to-Play",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "GOG Galaxy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gog.com/"
+      }
+    ]
+  },
+  {
+    "id": "ps-plus",
+    "name": "PlayStation Plus Essential",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Epic Free Games",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.epicgames.com/store/"
+      },
+      {
+        "name": "PlayStation Free-to-Play",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.playstation.com/"
+      },
+      {
+        "name": "Itch.io Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://itch.io/"
+      }
+    ]
+  },
+  {
+    "id": "ea-play",
+    "name": "EA Play",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 5.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Epic Free Games",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.epicgames.com/store/"
+      },
+      {
+        "name": "Steam F2P",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "Itch.io",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://itch.io/"
+      }
+    ]
+  },
+  {
+    "id": "nintendo-online",
+    "name": "Nintendo Switch Online",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 3.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Itch.io Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://itch.io/"
+      },
+      {
+        "name": "OpenEmu",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://openemu.org/"
+      },
+      {
+        "name": "RetroArch",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.retroarch.com/"
+      }
+    ]
+  },
+  {
+    "id": "nvidia-now",
+    "name": "NVIDIA GeForce NOW Priority",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Steam Remote Play",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "Parsec Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://parsec.app/"
+      },
+      {
+        "name": "Moonlight Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://moonlight-stream.org/"
+      }
+    ]
+  },
+  {
+    "id": "shadow-gaming",
+    "name": "Shadow Gaming PC",
+    "category": "Gaming",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 29.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Parsec Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://parsec.app/"
+      },
+      {
+        "name": "Steam Link",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://store.steampowered.com/"
+      },
+      {
+        "name": "Moonlight",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://moonlight-stream.org/"
+      }
+    ]
+  },
+  {
+    "id": "kindle-unlimited",
+    "name": "Kindle Unlimited",
+    "category": "Reading",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 11.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Open Library",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://openlibrary.org/"
+      },
+      {
+        "name": "Project Gutenberg",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gutenberg.org/"
+      },
+      {
+        "name": "Standard Ebooks",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://standardebooks.org/"
+      }
+    ]
+  },
+  {
+    "id": "scribd",
+    "name": "Scribd",
+    "category": "Reading",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 11.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Open Library",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://openlibrary.org/"
+      },
+      {
+        "name": "Project Gutenberg",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gutenberg.org/"
+      },
+      {
+        "name": "Libby",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://libbyapp.com/"
+      }
+    ]
+  },
+  {
+    "id": "medium",
+    "name": "Medium Membership",
+    "category": "Reading",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 5.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Substack Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://substack.com/"
+      },
+      {
+        "name": "Dev.to",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://dev.to/"
+      },
+      {
+        "name": "Hashnode",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://hashnode.com/"
+      }
+    ]
+  },
+  {
+    "id": "ynab",
+    "name": "YNAB",
+    "category": "Finance",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 14.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "ActualBudget",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://actualbudget.org/"
+      },
+      {
+        "name": "Firefly III",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.firefly-iii.org/"
+      },
+      {
+        "name": "GNUCash",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gnucash.org/"
+      }
+    ]
+  },
+  {
+    "id": "quickbooks",
+    "name": "QuickBooks Simple Start",
+    "category": "Finance",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 30.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Wave",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.waveapps.com/"
+      },
+      {
+        "name": "GNUCash",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.gnucash.org/"
+      },
+      {
+        "name": "Akaunting",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://akaunting.com/"
+      }
+    ]
+  },
+  {
+    "id": "freshbooks",
+    "name": "FreshBooks Lite",
+    "category": "Finance",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 19.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Wave",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.waveapps.com/"
+      },
+      {
+        "name": "Invoice Ninja",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.invoiceninja.com/"
+      },
+      {
+        "name": "Akaunting",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://akaunting.com/"
+      }
+    ]
+  },
+  {
+    "id": "cleanmymac",
+    "name": "CleanMyMac X",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "OnyX",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.titanium-software.fr/"
+      },
+      {
+        "name": "BleachBit",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.bleachbit.org/"
+      },
+      {
+        "name": "Disk Diag",
+        "type": "one-time",
+        "cost": 9.99,
+        "currency": "$",
+        "link": "https://apps.apple.com/"
+      }
+    ]
+  },
+  {
+    "id": "alfred",
+    "name": "Alfred Powerpack",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 3.75,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Raycast Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.raycast.com/"
+      },
+      {
+        "name": "ueli",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://ueli.app/"
+      },
+      {
+        "name": "Launchy",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.launchy.net/"
+      }
+    ]
+  },
+  {
+    "id": "pdf-expert",
+    "name": "PDF Expert",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.17,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Okular",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://okular.kde.org/"
+      },
+      {
+        "name": "PDF24",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.pdf24.org/"
+      },
+      {
+        "name": "LibreOffice Draw",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.libreoffice.org/"
+      }
+    ]
+  },
+  {
+    "id": "fantastical",
+    "name": "Fantastical Premium",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Google Calendar",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://calendar.google.com/"
+      },
+      {
+        "name": "Thunderbird Calendar",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.thunderbird.net/"
+      },
+      {
+        "name": "Proton Calendar",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/calendar"
+      }
+    ]
+  },
+  {
+    "id": "setapp",
+    "name": "Setapp",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Individual apps",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://alternativeto.net/"
+      },
+      {
+        "name": "Open Source alternatives",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://opensource.com/"
+      },
+      {
+        "name": "Homebrew apps",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://brew.sh/"
+      }
+    ]
+  },
+  {
+    "id": "istat-menus",
+    "name": "iStatMenus",
+    "category": "Utilities",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Stats (Mac)",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://github.com/exelban/stats"
+      },
+      {
+        "name": "Activity Monitor",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://support.apple.com/"
+      },
+      {
+        "name": "htop",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://htop.dev/"
+      }
+    ]
+  },
+  {
+    "id": "gsuite",
+    "name": "Google Workspace Starter",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 6.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "ProtonMail Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "Zoho Mail Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.zoho.com/mail/"
+      }
+    ]
+  },
+  {
+    "id": "proton-plus",
+    "name": "Proton Mail Plus",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 4.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Proton Mail Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "SimpleLogin",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://simplelogin.io/"
+      }
+    ]
+  },
+  {
+    "id": "superhuman",
+    "name": "Superhuman",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 30.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Thunderbird",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.thunderbird.net/"
+      },
+      {
+        "name": "Proton Mail",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Evolution",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://wiki.gnome.org/Apps/Evolution"
+      }
+    ]
+  },
+  {
+    "id": "fastmail",
+    "name": "Fastmail",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 3.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "ProtonMail Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "Zoho Mail",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.zoho.com/mail/"
+      }
+    ]
+  },
+  {
+    "id": "hey-email",
+    "name": "HEY Email",
+    "category": "Email",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 12.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Proton Mail Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/mail"
+      },
+      {
+        "name": "Tutanota",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://tuta.com/"
+      },
+      {
+        "name": "Thunderbird",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.thunderbird.net/"
+      }
+    ]
+  },
+  {
+    "id": "icloud-plus",
+    "name": "iCloud+ 50GB",
+    "category": "Cloud",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 0.99,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Google Drive 15GB",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://drive.google.com/"
+      },
+      {
+        "name": "Mega 20GB",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://mega.io/"
+      },
+      {
+        "name": "Proton Drive",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://proton.me/drive"
+      }
+    ]
+  },
+  {
+    "id": "backblaze",
+    "name": "Backblaze Personal",
+    "category": "Cloud",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 9.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Duplicati",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.duplicati.com/"
+      },
+      {
+        "name": "Restic",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://restic.net/"
+      },
+      {
+        "name": "Borg Backup",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.borgbackup.org/"
+      }
+    ]
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku Basic",
+    "category": "Hosting",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 5.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Fly.io Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://fly.io/"
+      },
+      {
+        "name": "Railway Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://railway.app/"
+      },
+      {
+        "name": "Render Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://render.com/"
+      }
+    ]
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean Droplet",
+    "category": "Hosting",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 6.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Oracle Free VPS",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://www.oracle.com/cloud/free/"
+      },
+      {
+        "name": "Google Cloud Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://cloud.google.com/free"
+      },
+      {
+        "name": "Hetzner",
+        "type": "one-time",
+        "cost": 4,
+        "currency": "€",
+        "link": "https://www.hetzner.com/"
+      }
+    ]
+  },
+  {
+    "id": "wpengine",
+    "name": "WP Engine Starter",
+    "category": "Hosting",
+    "subscriptionCost": {
+      "period": "monthly",
+      "amount": 25.0,
+      "currency": "$"
+    },
+    "alternatives": [
+      {
+        "name": "Coolify",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://coolify.io/"
+      },
+      {
+        "name": "Dokku",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://dokku.com/"
+      },
+      {
+        "name": "WordPress.com Free",
+        "type": "free",
+        "cost": 0,
+        "currency": "$",
+        "link": "https://wordpress.com/"
+      }
+    ]
+  }
+]
